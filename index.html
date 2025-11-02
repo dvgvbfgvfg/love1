@@ -1,0 +1,112 @@
+﻿<!DOCTYPE HTML>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <title>给宝贝的道歉</title>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <style type="text/css">
+        @font-face {
+            font-family: digit;
+            src: url('digital-7_mono.ttf') format("truetype");
+        } 
+<audio src="/music1.mp3" autoplay="autoplay">
+    </style>
+    <link href="style/default.css" type="text/css" rel="stylesheet">
+    <script type="text/javascript" src="style/jquery.js"></script>
+    <script type="text/javascript" src="style/garden.js"></script>
+    <script type="text/javascript" src="style/functions.js"></script>
+</head>
+
+<body>
+    <div id="mainDiv">
+        <div id="content">
+            <div id="code">
+                <p><span class="comments">
+                    <span class="comments">对不起，娅娅，我并没有其他的意思</span><br />
+                  <br />
+                  <span class="comments"> 我想想我真的是小题大作了，就想为了你哄我，忽视了你的感受，男的么先哄一下下自己的女朋友么，还老是想着这次你要先哄我，我才哄你</span><br />
+                  </p>
+                <p><span class="comments">
+                  <span class="comments">我知道这次是我不好，不该让你难过，你肯定偷偷滴难想了</span><br />
+                <br />
+                <span class="comments"> 我一直在想那些都是我不好</span><br />
+                </p>
+                <p><span class="comments">看感觉自己设么都不懂，老是想着自己，感觉自己太自私了，真的很抱歉</span><br />
+                </p>
+                <span class="comments"> 不该被我的这种情绪所影响、冲动和疏忽破坏</span><br />
+                </p>
+                  <br />
+                <span class="comments">原谅我这一次，好吗？</span></p>
+                <p><span class="comments">我真滴舍不得，不想因为我的错误让你离开</span></p>
+                <p><span class="comments">再给我一次机会，我下次也不会这样了</span><br />
+                  <br />
+                <span class="comments">等待你的原谅</span><br />
+                </p>
+
+            </div>
+            <div id="loveHeart">
+                <canvas id="garden"></canvas>
+                <div id="words">
+                    <div id="messages">
+<center>
+宝贝对不起
+</center>
+                        请原谅我
+                        <div id="elapseClock" style="display:none"></div>
+                        <a href='index2.html' id="accept">愿意原谅我吗？</a>
+                    </div>
+                    <div id="loveu">
+                        <br/>
+                        <div class="signature">- 爱你的我</div>
+                    </div>
+				     </div>
+				</div>
+			</div>
+</div>
+	<div class="bg1">	
+		<div class="main">
+			<footer style="line-height:20px">
+                <div id="copyright">
+                     <a href='' target="_blank"></a> 
+                     
+                </object>
+                </div>
+		</div>
+	</div>
+</div>
+
+
+    <script type="text/javascript">
+        var offsetX = $("#loveHeart").width() / 2;
+        var offsetY = $("#loveHeart").height() / 2 - 55;
+        
+        if (!document.createElement('canvas').getContext) {
+            var msg = document.createElement("div");
+            msg.id = "errorMsg";
+            msg.innerHTML = "Your browser doesn't support HTML5!<br/>Recommend use Chrome 14+/IE 9+/Firefox 7+/Safari 4+"; 
+            document.body.appendChild(msg);
+            $("#code").css("display", "none")
+            $("#copyright").css("position", "absolute");
+            $("#copyright").css("bottom", "10px");
+            document.execCommand("stop");
+        } else {
+            setTimeout(function () {
+                adjustWordsPosition();
+                startHeartAnimation();
+            }, 10000);
+            
+            $("#accept").click(function(){
+                $(this).hide();
+                $("#elapseClock").show();
+                var together = new Date();
+                timeElapse(together);
+                setInterval(function () {
+                    timeElapse(together);
+                }, 500);
+            })
+            adjustCodePosition();
+            $("#code").typewriter();
+        }
+    </script>
+</body>
+    <audio id="bgmMusic" src="img/看月亮爬上来.mp3" preload="auto" type="audio/mp3" autoplay loop></audio>
+</html>
